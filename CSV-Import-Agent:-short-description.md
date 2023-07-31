@@ -2,7 +2,7 @@ Steps
 --
 1) Create a table in your spreadsheet with all the assets and their values following the format of the table below
 2) Export your spreadsheet to a CSV file (.csv)
-3) Import the CSV file using the: CSV Import Agent
+3) Import the CSV file in OpenRemote using the: CSV Import Agent
 
 Table format for spreadsheet:
   | EXCLUDE |   |   |   |   |   |   |   |   |   |  
