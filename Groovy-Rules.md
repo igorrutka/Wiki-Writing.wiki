@@ -10,7 +10,11 @@ This example demonstrates how to control multiple lights simultaneously. We will
 2. Create on/off attribute with rule state:
    * Select the **Lights controller** asset and click on `MODIFY`
    * Click on `+ ADD ATTRIBUTE`
-   * Create an attribute with type `Custom attribute`, Name `onOff` and Value type `Boolean` and click `ADD`
+   * Create an attribute with:
+      * Type: `Custom attribute`
+      * Name: `onOff`
+      * Value type: `Boolean`
+   * Click `ADD`
    * Click on the `>` of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
    * Select `Rule state` and click `ADD`
    * Click `SAVE` to save the changes
@@ -20,9 +24,9 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Select **Light 1** and **Light 2** in the list of assets, and drag them under **Light controller**
 
 4. Create a group rule:
-   * Select the Lights controller asset and note down the asset ID (the last part of the URL)
+   * Select the **Lights controller** and note down its asset ID (the last part of the URL)
    * Go to the `Rules` page and click the `+`
-   * Select `Groovy`. A basic Groovy rule example will appear in the code editor; remove this example
+   * Select `Groovy`. A basic Groovy rule example will appear in the code editor, remove this example
    * Copy the [Group Control Groovy Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor field
    * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
    * Name the rule **Lights controller rule** and click `SAVE`
