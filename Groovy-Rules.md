@@ -58,9 +58,9 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
    * Copy the [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
    * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
-   * Name the rule **Lights Controller rule** and click `SAVE`
+   * Name the rule **Lights controller rule** and click `SAVE`
 
-After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
+After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the **Lights controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
