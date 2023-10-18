@@ -1,8 +1,15 @@
-## Example Groovy rules
-* [Groovy rule: group control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
-* [Groovy rule: group summation]
+Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Groovy Rules can interact with various objects that are exposed to the scripting engine. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
 
-### Example: Group Control
+Groovy Rules can be created in the technical manager and must be written manually. The following sections give more information on how to write your own Groovy Rules.
+
+# Example Groovy Rules
+Groovy Rule templates:
+* [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
+* [Groovy Rule: Group Summation]
+
+Below, you can find detailed examples on how to use Groovy Rules.
+
+## Example: Group Control
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
 
 1. Create assets:
@@ -30,9 +37,13 @@ This example demonstrates how to control multiple lights simultaneously. We will
 4. Create a group rule:
    * Select the **Lights controller** and note down its asset ID (the last part of the URL)
    * Go to the `Rules` page and click the `+`
-   * Select `Groovy`. A basic Groovy rule example will appear in the code editor, remove this example
-   * Copy the [Groovy rule: group control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor field
+   * Select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
+   * Copy the [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor field
    * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
    * Name the rule **Lights controller rule** and click `SAVE`
 
 After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the "Lights Controller" is used. You can use this rule as a starting point for your own custom group rules.
+
+# See Also
+- [[Create Rules|User-Guide:-Create Rules]]
+- [[Manager UI|User-Guide:-Manager-UI]]
