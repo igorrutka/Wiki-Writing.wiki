@@ -1,13 +1,31 @@
-Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Groovy Rules can interact with various objects that are exposed to the scripting engine. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
+Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
 
 Groovy Rules can be created in the technical manager and must be written manually. The following sections give more information on how to write your own Groovy Rules.
 
+# How do Groovy rules work?
+
+Groovy rules work using a Groovy scripting engine. Rules are parsed and various objects are bound. The rules are subsequently registered, ordered from top to bottom within a ruleset.
+
+List of objects:
+
+* `LOG` provides basic logging functionality using `java.util.logging.Logger`
+
+* `rules` provides access to the ruleset. This is how individual rules are added to the ruleset. [Relevant class in source](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/RulesBuilder.java)
+
+* `assets` provides access to relevant assets. [Relevant class in source](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Assets.java)
+
+* `users` provides access to relevant users. [Relevant class in source](https://github.com/openremote/openremote/blob/master/model/src/main/java/org/openremote/model/rules/Users.java)
+
+* `notifications` provides the ability to send notifications. [Relevant class in source](https://github.com/openremote/openremote/blob/master/manager/src/main/java/org/openremote/manager/rules/facade/NotificationsFacade.java)
+
+
 # Example Groovy Rules
+In this section you can find templates and corresponding examples on how to use Groovy Rules.
+
 Groovy Rule templates:
 * [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
 * [Groovy Rule: Group Summation]
 
-Below, you can find detailed examples on how to use Groovy Rules.
 
 ## Example: Group Control
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
