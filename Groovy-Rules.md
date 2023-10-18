@@ -32,12 +32,12 @@ This example demonstrates how to control multiple lights simultaneously. We will
 
 1. Create assets:
    * Go to the `Assets` page and click the `+` 
-   * Select the `Thing Asset` and name it **Lights controller**
+   * Select the `Thing Asset` and name it **Lights Controller**
    * Click `ADD` to create the asset
    * Create 2 additional assets named **Light 1** and **Light 2** by repeating the above steps
 
 2. Create on/off attribute with rule state:
-   * Select the **Lights controller** asset and click on `MODIFY`
+   * Select the **Lights Controller** asset and click on `MODIFY`
    * Click on `+ ADD ATTRIBUTE`
    * Create an attribute with:
       * Type: `Custom attribute`
@@ -53,14 +53,14 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Select **Light 1** and **Light 2** in the list of assets, and drag them under **Light controller**
 
 4. Create a group rule:
-   * Select the **Lights controller** and note down its asset ID (the last part of the URL)
+   * Select the **Lights Controller** and note down its asset ID (the last part of the URL)
    * Go to the `Rules` page and click the `+`
    * Select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
    * Copy the [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
-   * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
-   * Name the rule **Lights controller rule** and click `SAVE`
+   * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights Controller** asset
+   * Name the rule **Lights Controller rule** and click `SAVE`
 
-After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the **Lights controller** is used. You can use this rule as a starting point for your own custom group rules.
+After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
