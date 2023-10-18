@@ -1,10 +1,10 @@
 Groovy Rules are written in Groovy, a programming language that can seamlessly work together with Java. These rules are capable of performing any task that OpenRemote allows rules to do and are intended for scenarios too complex to be defined by [[When-Then Rules|User-Guide:-Use WHEN-THEN Rules]] or [[Flow Rules|User-Guide:-Use Flow Rules]]. Users with programming experience may prefer to write rules in Groovy, regardless of their complexity.
 
-Groovy Rules can be created in the technical manager and must be written manually. The following sections give more information on how to write your own Groovy Rules.
+Groovy Rules can be created in the technical manager and must be written manually. The following sections give more information on how to create your own Groovy Rules.
 
-# How do Groovy rules work?
+# How do Groovy Rules work?
 
-Groovy rules work using a Groovy scripting engine. Rules are parsed and various objects are bound. The rules are subsequently registered, ordered from top to bottom within a ruleset.
+Groovy Rules work using a Groovy scripting engine. Rules are parsed and various objects are bound. The rules are subsequently registered, ordered from top to bottom within a ruleset.
 
 List of objects:
 
@@ -22,7 +22,7 @@ List of objects:
 # Example Groovy Rules
 In this section you can find templates and corresponding examples on how to use Groovy Rules.
 
-Groovy Rule templates:
+## Groovy Rule templates:
 * [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
 * [Groovy Rule: Group Summation]
 
@@ -60,7 +60,7 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
    * Name the rule **Lights controller rule** and click `SAVE`
 
-After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the "Lights Controller" is used. You can use this rule as a starting point for your own custom group rules.
+After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
