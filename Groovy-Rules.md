@@ -1,5 +1,9 @@
+## Example Groovy rules
+* [Groovy rule: group control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
+* [Groovy rule: group summation]
+
 ### Example: Group Control
-This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset. If you already have an asset group you can skip steps 1-3.
+This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
 
 1. Create assets:
    * Go to the `Assets` page and click the `+` 
@@ -27,7 +31,7 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Select the **Lights controller** and note down its asset ID (the last part of the URL)
    * Go to the `Rules` page and click the `+`
    * Select `Groovy`. A basic Groovy rule example will appear in the code editor, remove this example
-   * Copy the [Group Control Groovy Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor field
+   * Copy the [Groovy rule: group control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor field
    * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights controller** asset
    * Name the rule **Lights controller rule** and click `SAVE`
 
