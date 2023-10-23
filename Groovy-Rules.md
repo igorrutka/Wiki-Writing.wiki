@@ -24,8 +24,6 @@ In this section you can find templates and corresponding examples on how to use 
 
 ## Groovy Rule templates:
 * [Groovy Rule: Group Control ](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
-* [Groovy Rule: Group Summation]
-
 
 ## Example: Group Control
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
