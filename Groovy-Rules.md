@@ -28,11 +28,10 @@ In this section you can find templates and corresponding examples on how to use 
 ## Example: Group Control
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
 
-1. Create assets:
+1. Create asset:
    * Go to the `Assets` page and click the `+` 
    * Select the `Thing Asset` and name it **Lights Controller**
    * Click `ADD` to create the asset
-   * Create 2 additional assets named **Light 1** and **Light 2** by repeating the above steps
 
 2. Create on/off attribute with rule state:
    * Select the **Lights Controller** asset and click on `MODIFY`
@@ -45,7 +44,9 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Click on the `>` of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
    * Select `Rule state` and click `ADD`
    * Click `SAVE` to save the changes
-   * Repeat the above steps for **Light 1** and **Light 2**
+   * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Light 1** and **Light 2**, and `SAVE` the assets
+   * Click on `VIEW` to return to the asset view
+   
 
 3. Create a group:
    * Select **Light 1** and **Light 2** in the assets list, and drag them under **Lights controller**
