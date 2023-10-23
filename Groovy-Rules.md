@@ -48,7 +48,7 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Repeat the above steps for **Light 1** and **Light 2**
 
 3. Create a group:
-   * Select **Light 1** and **Light 2** in the list of assets, and drag them under **Lights controller**
+   * Select **Light 1** and **Light 2** in the assets list, and drag them under **Lights controller**
 
 4. Create a group rule:
    * Select the **Lights Controller** asset and note down its asset ID (the last part of the URL)
