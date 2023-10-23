@@ -26,6 +26,9 @@ In this section you can find templates and corresponding examples on how to use 
 * [Groovy Rule: Group Control ](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
 
 ## Example: Group Control
+![OpenRemote groovy group control example image](https://github.com/igorrutka/Wiki-Writing/assets/107846439/bde44aaa-899e-4460-b7d8-d8718e4d140a)
+_Groovy Rule: Group Control example. The image displays the asset group along with its attributes and configuration items used in this example._
+
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
 
 1. Create asset:
@@ -44,7 +47,7 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Click on the `>` of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
    * Select `Rule state` and click `ADD`
    * Click `SAVE` to save the changes
-   * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Light 1** and **Light 2**, and `SAVE` the assets
+   * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Light 1** and **Light 2**
    * Click on `VIEW` to return to the asset view
    
 
