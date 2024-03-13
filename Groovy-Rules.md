@@ -20,19 +20,19 @@ List of objects:
 
 
 # Example Groovy Rules
-In this section you can find templates and corresponding examples on how to use Groovy Rules.
+In this section you can find code templates and corresponding examples on how to use Groovy Rules.
 
 ## Groovy Rule templates:
-* [Groovy Rule: Group Control ](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
+* [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
 
 ## Example: Group Control
 ![OpenRemote groovy group control example image](https://github.com/igorrutka/Wiki-Writing/assets/107846439/bde44aaa-899e-4460-b7d8-d8718e4d140a)
-_Groovy Rule: Group Control example. The image displays the asset group along with its attributes and configuration items used in this example._
+_Example: Group Control. The asset group along with the attributes and configuration items used in this example._
 
 This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
 
 1. Create asset:
-   * Go to the `Assets` page and click the `+` 
+   * Go to the `Assets` page and click the `+` icon
    * Select the `Thing Asset` and name it **Lights Controller**
    * Click `ADD` to create the asset
 
@@ -44,25 +44,24 @@ This example demonstrates how to control multiple lights simultaneously. We will
       * Name: `onOff`
       * Value type: `Boolean`
    * Click `ADD`
-   * Click on the `>` of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
+   * Click on the `>` icon of the newly created `onOff` attribute and click on `+ ADD CONFIGURATION ITEMS`
    * Select `Rule state` and click `ADD`
    * Click `SAVE` to save the changes
    * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Light 1** and **Light 2**
    * Click on `VIEW` to return to the asset view
    
 
-3. Create a group:
-   * Select **Light 1** and **Light 2** in the assets list, and drag them under **Lights controller**
+3. Create asset group:
+   * Select **Light 1** and **Light 2** from the assets list, and drag them over to **Lights controller**
 
-4. Create a group rule:
-   * Select the **Lights Controller** asset and note down its asset ID (the last part of the URL)
-   * Go to the `Rules` page and click the `+`
-   * Select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
-   * Copy the [Groovy Rule: Group Control](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
-   * In the code editor, replace the `parentAssetId` with the asset ID of your **Lights Controller** asset
+4. Create rule:
+   * Select the **Lights Controller** asset and note down its asset ID (the last part of the URL, see above figure)
+   * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
+   * Copy the [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
+   * In the code editor, replace the asset ID of the `parentAssetId` variable with the asset ID of your **Lights Controller** asset
    * Name the rule **Lights Controller rule** and click `SAVE`
 
-After following the above steps, you should be able to control **Light 1** and **Light 2** by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
+After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
