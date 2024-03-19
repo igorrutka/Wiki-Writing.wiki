@@ -24,6 +24,7 @@ In this section you can find code templates and corresponding examples on how to
 
 ## Groovy Rule templates:
 * [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
+* [Group Summation Rule]
 
 ## Example: Group Control
 ![OpenRemote groovy group control example figure](https://github.com/openremote/openremote/assets/107846439/333f1aab-a9d9-40a8-a387-cfc4287b651a)
@@ -62,6 +63,45 @@ This example demonstrates how to control multiple lights simultaneously. We will
    * Name the rule **Lights Controller rule** and click `SAVE`
 
 After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
+
+## Example: Group Summation
+_figure_
+
+This example demonstrates how to sum attribute values from children assets to the parent asset in a group. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
+
+1. Create asset:
+   * Go to the `Assets` page and click the `+` icon
+   * Select the `Thing Asset` and name it **Solar Farm**
+   * Click `ADD` to create the asset
+
+2. Create solar power attribute with rule state:
+   * Select the **Solar Farm** asset and click on `MODIFY`
+   * Click on `+ ADD ATTRIBUTE`
+   * Create an attribute with:
+      * Type: `Custom attribute`
+      * Name: `solarPower`
+      * Value type: `Number`
+   * Click `ADD`
+   * Click on the `>` icon of the newly created `solarPower` attribute and click on `+ ADD CONFIGURATION ITEMS`
+   * Select `Rule state` and click `ADD`
+   * Click `SAVE` to save the changes
+   * Create 2 additional assets by clicking the `❐` copy icon, name the assets **Solar Panel 1** and **Solar Panel 2**
+   * Click on `VIEW` to return to the asset view
+   
+
+3. Create asset group:
+   * Select **Solar Panel 1** and **Solar Panel 2** from the assets list, and drag them to **Solar Farm**
+
+4. Create rule:
+   * Select the **Solar Farm** asset and note down its asset ID (the last part of the URL, see above figure)
+   * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
+   * Copy the [Group Summation Rule] into the code editor
+   * In the code editor, replace the asset ID of the `parentAssetId` variable with your **Solar Farm** asset ID
+   * Name the rule **Solar Power Summation rule** and click `SAVE`
+
+TODO add specific text for summation
+After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
+
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
