@@ -26,10 +26,10 @@ In this section you can find code templates and corresponding examples on how to
 * [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy)
 
 ## Example: Group Control
-![OpenRemote groovy group control example image](https://github.com/igorrutka/Wiki-Writing/assets/107846439/bde44aaa-899e-4460-b7d8-d8718e4d140a)
+![OpenRemote groovy group control example figure](https://github.com/openremote/openremote/assets/107846439/333f1aab-a9d9-40a8-a387-cfc4287b651a)
 _Example: Group Control. The asset group along with the attributes and configuration items used in this example._
 
-This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group you can skip steps 1-3.
+This example demonstrates how to control multiple lights simultaneously. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
@@ -52,13 +52,13 @@ This example demonstrates how to control multiple lights simultaneously. We will
    
 
 3. Create asset group:
-   * Select **Light 1** and **Light 2** from the assets list, and drag them over to **Lights controller**
+   * Select **Light 1** and **Light 2** from the assets list, and drag them to **Lights controller**
 
 4. Create rule:
    * Select the **Lights Controller** asset and note down its asset ID (the last part of the URL, see above figure)
    * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
    * Copy the [Group Control Rule](https://github.com/openremote/openremote/blob/master/test/src/test/resources/org/openremote/test/rules/ChildAssetControl.groovy) into the code editor
-   * In the code editor, replace the asset ID of the `parentAssetId` variable with the asset ID of your **Lights Controller** asset
+   * In the code editor, replace the asset ID of the `parentAssetId` variable with your **Lights Controller** asset ID
    * Name the rule **Lights Controller rule** and click `SAVE`
 
 After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
