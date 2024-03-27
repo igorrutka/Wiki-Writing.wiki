@@ -103,8 +103,8 @@ This example demonstrates how to sum attribute values from child assets to the p
 After following the above steps, you should be able to set power values for **Solar Panel 1** and **Solar Panel 2** and see the sum in the **Solar Farm** power attribute. You can use this rule as a starting point for your own custom group rules.
 
 Additional information:
-- By default all child attributes with Rule state configuration will be summed. If you only want to sum specific attributes you can specify their attribute names in the attributeNames variable.
-- By default the parent asset type and child asset type must match. If you want to sum equally named attributes of different asset types you can set the matchParentAssetType variable to false.
+- By default all child attributes with `Rule state` configuration will be summed. If you only want to sum specific attributes you can specify their attribute names in the `attributeNames` variable.
+- By default the parent asset type and child asset type must match. If you want to sum equally named attributes of different asset types you can set the `matchParentAssetType` variable to `false`.
 - The rule is triggered when there are child attribute timestamp changes detected inside the group. If you move a child asset outside the group the sum is not recalculated until a child attribute timestamp is updated inside the group.
 
 # See Also
