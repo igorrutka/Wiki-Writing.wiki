@@ -65,16 +65,17 @@ This example demonstrates how to control multiple lights simultaneously. We will
 After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
 
 ## Example: Group Summation
-_figure_
+![OpenRemote groovy group summation example figure](https://github.com/igorrutka/Wiki-Writing/assets/107846439/38f44dfe-c768-44be-9798-4adfeb6f50c7)
+_Example: Group Summation. The asset group along with the attributes and configuration items used in this example._
 
-This example demonstrates how to sum attribute values from children assets to the parent asset in a group. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
+This example demonstrates how to sum attribute values from child assets to the parent asset in a group. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
    * Select the `Thing Asset` and name it **Solar Farm**
    * Click `ADD` to create the asset
 
-2. Create solar power attribute with rule state:
+2. Create attribute with rule state:
    * Select the **Solar Farm** asset and click on `MODIFY`
    * Click on `+ ADD ATTRIBUTE`
    * Create an attribute with:
