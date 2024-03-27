@@ -100,9 +100,12 @@ This example demonstrates how to sum attribute values from child assets to the p
    * In the code editor, replace the asset ID of the `parentAssetId` variable with your **Solar Farm** asset ID
    * Name the rule **Solar Power Summation rule** and click `SAVE`
 
-TODO add specific text for summation
-After following the above steps, you should be able to control **Light 1** and **Light 2** simultaneously by clicking on the `On off` button of the **Lights Controller**. You can still control lights individually, but their value is overwritten each time the **Lights Controller** is used. You can use this rule as a starting point for your own custom group rules.
+After following the above steps, you should be able to set power values for **Solar Panel 1** and **Solar Panel 2** and see the sum in the **Solar Farm** power attribute. You can use this rule as a starting point for your own custom group rules.
 
+Additional information:
+- By default all child attributes with Rule state configuration will be summed. If you only want to sum specific attributes you can specify their attribute names in the attributeNames variable.
+- By default the parent asset type and child asset type must match. If you want to sum equally named attributes of different asset types you can set the matchParentAssetType variable to false.
+- The rule is triggered when there are child attribute timestamp changes detected inside the group. If you move a child asset outside the group the sum is not recalculated until a child attribute timestamp is updated inside the group.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
