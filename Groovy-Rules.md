@@ -68,7 +68,7 @@ After following the above steps, you should be able to control **Light 1** and *
 ![OpenRemote groovy group summation example figure](https://github.com/igorrutka/Wiki-Writing/assets/107846439/38f44dfe-c768-44be-9798-4adfeb6f50c7)
 _Example: Group Summation. The asset group along with the attributes and configuration items used in this example._
 
-This example demonstrates how to sum attribute values from child assets to the parent asset in a group. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
+This example demonstrates how to sum attribute values from child assets to the parent asset within a group. We will use a generic `Thing Asset` for demonstration purposes but you can replace it with your own asset type. If you already have an asset group with `Rule state` configuration, you can skip steps 1-3.
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
@@ -96,16 +96,16 @@ This example demonstrates how to sum attribute values from child assets to the p
 4. Create rule:
    * Select the **Solar Farm** asset and note down its asset ID (the last part of the URL, see above figure)
    * Go to the `Rules` page, click the `+` icon, and select `Groovy`. A basic Groovy Rule example will appear in the code editor, remove this example
-   * Copy the [Group Summation Rule] into the code editor
+   * Copy the [Group Summation Rule, coming soon] into the code editor
    * In the code editor, replace the asset ID of the `parentAssetId` variable with your **Solar Farm** asset ID
    * Name the rule **Solar Power Summation rule** and click `SAVE`
 
-After following the above steps, you should be able to set power values for **Solar Panel 1** and **Solar Panel 2** and see the sum in the **Solar Farm** power attribute. You can use this rule as a starting point for your own custom group rules.
+After following the steps above, you should be able to set the power values for **Solar Panel 1** and **Solar Panel 2** and see the sum in the **Solar Farm** power attribute. You can use this rule as a starting point for your own custom group rules.
 
 Additional information:
-- By default all child attributes with `Rule state` configuration will be summed. If you only want to sum specific attributes you can specify their attribute names in the `attributeNames` variable.
-- By default the parent asset type and child asset type must match. If you want to sum equally named attributes of different asset types you can set the `matchParentAssetType` variable to `false`.
-- The rule is triggered when there are child attribute timestamp changes detected inside the group. If you move a child asset outside the group the sum is not recalculated until a child attribute timestamp is updated inside the group.
+- By default, all child attributes with `Rule state` configuration will be summed. If you only want to sum specific attributes, you can specify their attribute names in the `attributeNames` variable.
+- By default, the parent asset type and child asset type must match. If you want to sum equally named attributes of different asset types, you can set the `matchParentAssetType` variable to `false`.
+- The rule is triggered when there are child attribute timestamp changes detected within the group. If you move a child asset outside the group, the sum is not recalculated until a child attribute timestamp is updated within the group.
 
 # See Also
 - [[Create Rules|User-Guide:-Create Rules]]
