@@ -1,5 +1,5 @@
 ## Example: EMS setup
-This example demonstrates how to setup up Strandnet Energy Management System (EMS).
+This example demonstrates how to setup up a **Strandnet Energy Management System** (EMS).
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
@@ -12,7 +12,7 @@ This example demonstrates how to setup up Strandnet Energy Management System (EM
    * Fill in the `Power limit minimum profile (kW)` field (**-1000**)
    * Click the `Generate power limit minimum profile manual input`
 
-This will create a power limit profile with steps of 15 minutes for each day of the week in the `Power limit maximum profile manual input` field. You can manually change values for each interval and click the submit arrow when you are done. You can also copy the text and save it as a `.csv` file. This CSV file you can open with a spreadsheet program like google sheets. In google sheets you can make adjustments and export it again as a CSV file. Next, you can open this CSV file in a text editor and copy the text to the `Power limit maximum profile manual input` and submit the changes by clicking the submit arrow. You can do the same for the `Power limit maximum profile manual input`. You can also choose to only set a maximum or minimum power limit profile, it is not required to have both for the optimisation routine.
+This will create a power limit profile with 15-minute steps for each day of the week in the `Power limit maximum profile manual input` field. You can manually change values for each interval and click the submit arrow when you are done. You can also copy the text and save it as a `.csv` file. This CSV file you can open with a spreadsheet program like google sheets. In your spreadsheet you can make adjustments and export the new power profile again as a CSV file. Next, you can open this CSV file in a text editor and copy the text to the `Power limit maximum profile manual input` and submit the changes by clicking the submit arrow. You can do the same for the `Power limit minimum profile manual input`. You can also choose to only set a maximum or minimum power limit profile, it is not required to have both for the optimisation routine.
 
 3. Display power limit profiles:
    * Go to the `Insights` page and click the `+` icon
@@ -21,5 +21,7 @@ This will create a power limit profile with steps of 15 minutes for each day of 
    * Set the Display `Default timeframe` to 'This day'
    * Click `SAVE` and then `VIEW` to exit the `MODIFY` mode
 
+Now you have a line chart with your power limit profiles. You can change the time range to see your power limit profile for different days or the whole week.
 
+**Note:** If problems occur during power limit profile setup you can go the the `Logs` page to get information about the type of error.
 
