@@ -1,5 +1,5 @@
 ## Example: EMS setup
-This example demonstrates how to setup up a **Strandnet Energy Management System** (EMS).
+This example demonstrates how to setup up a **Strandnet Energy Management System**.
 
 1. Create asset:
    * Go to the `Assets` page and click the `+` icon
