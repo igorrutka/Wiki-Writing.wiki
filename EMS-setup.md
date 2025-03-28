@@ -19,7 +19,7 @@ This will create a power limit profile with steps of 15 minutes for each day of 
    * Create a `Line Chart` and name it (**Power limit profiles**)
    * Connect the `Power limit maximum profile manual` and `Power limit maximum profile manual` attributes
    * Set the Display `Default timeframe` to 'This day'
-   * Click `SAVE` 
+   * Click `SAVE` and then `VIEW` to exit the `MODIFY` mode
 
 
 
